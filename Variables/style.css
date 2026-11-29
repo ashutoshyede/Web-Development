@@ -1,0 +1,38 @@
+    :root {
+        --color: rgb(247, 156, 250);
+    }
+
+    * {
+        margin: 0px;
+        padding: 0px;
+
+    }
+
+    .main {
+        background-color: aqua;
+    }
+
+    ul {
+        display: flex;
+    }
+
+    ul li {
+        padding: 34px;
+        border: 5px solid black;
+        list-style: none;
+        opacity: 0.8;
+
+    }
+
+    ul li:first-child {
+        background-color: aquamarine;
+
+    }
+
+    .com {
+        background-color: var(--color);
+    }
+
+    body {
+        background-color: rgb(247, 229, 201);
+    }
