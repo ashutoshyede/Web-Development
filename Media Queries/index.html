@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediaQueries</title>
+    <style>
+        body {
+            background-color: aqua;
+        }
+
+        @media screen and (orientation: portrait) {
+            body {
+                border: 2px solid blanchedalmond;
+            }
+        }
+
+        @media only screen and (max-width: 455px) {
+            body {
+
+                background-color: rgb(216, 38, 207);
+
+            }
+
+            .box {
+                flex-direction: column;
+            }
+        }
+
+        .box {
+            display: flex;
+        }
+
+        .as {
+            width: 344px;
+            height: 344px;
+            background-color: blueviolet;
+            padding: 3px;
+            margin: 3px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        Hey I am aqua box!
+    </div>
+
+    <div class="box">
+        <div class="as"></div>
+        <div class="as"></div>
+        <div class="as"></div>
+    </div>
+</body>
+
+</html>
