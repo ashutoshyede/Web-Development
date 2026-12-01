@@ -1,0 +1,141 @@
+:root {
+    --main-color: #ff6b6b;
+    --second-color: #feca57;
+    --third-color: #1dd1a1;
+    --bg-color: #ffffff;
+    --text-color: #222222;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+#blue:checked~.page {
+    --main-color: #1809e3;
+    --second-color: #74b9ff;
+    --third-color: #00cec9;
+}
+
+#green:checked~.page {
+    --main-color: #05ef24;
+    --second-color: #badc58;
+    --third-color: #55efc4;
+}
+
+#purple:checked~.page {
+    --main-color: #867adf;
+    --second-color: #fd79a8;
+    --third-color: #a29bfe;
+}
+
+#dark:checked~.page {
+    --main-color: #e17055;
+    --second-color: #fdcb6e;
+    --third-color: #00cec9;
+    --bg-color: #01010a;
+    --text-color: #f1f1f1;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.page {
+    min-height: 100vh;
+    background: var(--bg-color);
+    color: var(--text-color);
+    text-align: center;
+    transition: background 0.4s, color 0.4s;
+}
+
+header {
+    background: var(--main-color);
+    padding: 40px 20px;
+    color: white;
+    transition: background 0.4s;
+}
+
+.boxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+.box {
+    width: 160px;
+    height: 120px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    transition: background 0.4s;
+}
+
+.box1 {
+    background: red;
+    color: white;
+}
+
+.box2 {
+    background: purple;
+    color: #222;
+}
+
+.box3 {
+    background: rgb(251, 106, 106)
+}
+
+.box4 {
+    background-color: #00fffbfe
+}
+
+.box5 {
+    background-color: #1e01f7;
+}
+
+.box6 {
+    background-color: #fc02b9;
+}
+
+.box7 {
+
+    background-color: #dcfd06;
+}
+
+.box8 {
+    background-color: #03f94d;
+}
+
+label {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 6px;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.b-red {
+    background: #ff6b6b;
+}
+
+.b-blue {
+    background: #1809e3;
+}
+
+.b-green {
+    background: #05ef24;
+}
+
+.b-purple {
+    background: #867adf;
+}
+
+.b-dark {
+    background: #01010a;
+}
