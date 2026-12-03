@@ -1,0 +1,31 @@
+*{
+    margin: 1px;  
+}
+
+img{
+    float: right;
+    border: 3px solid black;
+    border-radius: 10px;
+}
+
+.nav{
+    background-color: #ded9d9;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+.ashu{
+    background-color: #87cae7;
+    border: 2px solid rgb(167, 20, 20);
+    border-radius: 10px;
+}
+
+.ashu:nth-child(2){
+    background-color: #3cb8b3;
+}
+
+.ashu:nth-child(3){
+    clear: both;
+    background-color: #c0c458;
+    border: 2px solid rgb(167, 20, 20);
+}
