@@ -1,0 +1,46 @@
+* {
+    margin: 10px;
+    padding: 10px;
+}
+
+.boxer {
+    height: 670px;
+    width: 400px;
+    color: rgb(30, 30, 29);
+    background-color: rgb(18, 49, 58);
+    border: 2px solid white;
+    border-radius: 15px;
+}
+
+.box {
+    display: inline-block;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: 2px solid white;
+    background-color: rgb(55, 81, 88);
+}
+
+.box :nth-child(1) {
+    background-color: rgb(7, 34, 27);
+}
+
+.ashu {
+    background-color: rgb(7, 34, 27);
+    width: 350px;
+    height: 30px;
+    border: 2px solid white;
+    border-radius: 30px;
+    color: rgb(255, 255, 255);
+}
+
+.tosh {
+    height: 185px;
+    border: 2px solid white;
+    border-radius: 15px;
+    background-color: rgb(5, 47, 36);
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+}
