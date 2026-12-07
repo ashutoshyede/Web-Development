@@ -1,0 +1,26 @@
+* {
+    margin: 10px;
+}
+
+.contener {
+    background-color: rgb(100, 148, 190);
+    border: 2px solid rgb(0, 0, 0);
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-flow: row wrap;
+    /* gap: 30px; 
+            row-gap: 40px; */
+    /* column-gap: 10px; */
+    /* gap: 40px 10px; */
+}
+
+.item {
+    margin: 10px;
+    background-color: rgb(221, 15, 186);
+    height: 40px;
+    width: 40px;
+    border: 2px solid black;
+}
