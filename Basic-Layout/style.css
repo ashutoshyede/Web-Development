@@ -1,0 +1,83 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+}
+
+nav {
+    height: 50px;
+    background-color: pink;
+    border: 2px solid black;
+}
+
+main {
+    padding: 10px;
+    background-color: green;
+
+}
+
+.Box {
+    margin: 20px;
+    display: flex;
+    margin: 20px;
+    padding: 10px;
+
+}
+
+.ashu {
+    margin: 10px;
+    padding: 10px;
+    height: 70vh;
+    width: 50vw;
+    background-color: rgb(14, 224, 179);
+    border: 2px solid rgb(28, 28, 28);
+    border-radius: 10px;
+    display: inline block;
+
+}
+
+.tosh {
+    margin: 10px;
+    padding: 10px;
+    height: 70vh;
+    width: 50vw;
+    background-color: rgb(150, 21, 236);
+    border: 2px solid rgb(28, 28, 28);
+    border-radius: 10px;
+    display: inline block;
+}
+
+.orenge-box {
+    height: 60px;
+    width: 60px;
+    background-color: orange;
+    border: 2px solid rgb(58, 39, 5);
+    border-radius: 50px;
+    right: 23px;
+    bottom: 12px;
+    position: fixed;
+}
+
+.yede {
+    color: aliceblue;
+    text-align: center;
+    font-size: 3em;
+    margin: 20px;
+    height: 20vh;
+    background-color: black;
+    border: 3px solid white;
+    border-radius: 50px;
+
+
+}
+
+footer {
+    height: 60px;
+    background-color: bisque;
+    border: 2px solid black;
+
+}
