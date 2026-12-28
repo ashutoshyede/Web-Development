@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animations </title>
+    <style>
+        * {
+            margin: 20px;
+        }
+
+        .animi {
+            width: 60vw;
+            height: 80vh;
+            background-color: aquamarine;
+            border: 2px solid black;
+            border-radius: 5px;
+
+        }
+
+        .box {
+            margin: 10px;
+            height: 10vb;
+            width: 5vw;
+            background-color: rgb(238, 29, 40);
+            border: 2px solid black;
+            border-radius: 5px;
+            animation-name: AshuAnimations;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+            animation-timing-function: cubic-bezier(0, 0.65, 0.8, 0.17);
+            animation-delay: 2s;
+        }
+
+        @keyframes AshuAnimations {
+            from {}
+
+            to {
+                transform: translate(1000px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="animi">
+        <div class="box">Box0</div>
+    </div>
+</body>
+
+</html>
